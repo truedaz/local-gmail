@@ -1,0 +1,26 @@
+# === Sensitive Data ===
+.env
+.env.local
+.env.*.local
+
+# === Dependencies ===
+node_modules/
+
+# === System Files ===
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+*.orig
+
+# === IDE / Editor ===
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# === Logs ===
+*.log
+npm-debug.log*
